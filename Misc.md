@@ -6,13 +6,6 @@ If you're looking for a commandline interface like what webviewjar have, you may
 
 We're waiting for webview's Android support in [webview#426](https://github.com/webview/webview/pull/426) and [webview#103](https://github.com/webview/webview/issues/103). It not a good idea for a "binding" libary to support Android using `Webview` component in Android.
 
-# About Kotlin/Native
-
-There's an experimental WIP Kotlin/Native binding  in [experimental/kotlin-native](https://github.com/Winterreisender/webviewko/tree/main/experimental/kotlin-native)
- that works on Windows 10 x64, single thread, without `dispath` now. There's also a experimental native webviewkoCLI in [webviewkoCLI v0.1.1](https://github.com/Winterreisender/webviewkoCLI/releases/tag/0.1.1)
-
-We're trying bind webview with Kotlin/Native statically but find it quite difficult with litte of references, examples. Our program won't link with `undefined symbol: std::__throw_bad_array_new_length()` and we think it is related to `mingw 9.0.0`. We'll wait for Kotlin/Native to upgrade their Mingw to a newer version.
-
 # About webviewko and webviewJar
 
 Initially I just want a webviewJar with a newer webview version. But eventually I rewrite the bindings in pure Kotlin with a little different API. I think it should be an alternative rather than a modified version of webviewjar.
