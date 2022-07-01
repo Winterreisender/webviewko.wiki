@@ -8,15 +8,7 @@ We're waiting for webview's Android support in [webview#426](https://github.com/
 
 # About webviewko and webviewJar
 
-Initially I just want a webviewJar with a newer webview version. But eventually I rewrite the bindings in pure Kotlin with a little different API. I think it should be an alternative rather than a modified version of webviewjar.
-
-Kotlin is a JVM language that could interop with Java. Comparing to webviewJar, which can also be used by both Java and Kotlin, there are some difference:
-
-- webviewko is written in pure Kotlin and webviewJar is written in Java
-- webviewko use a newer version of webview and support Java/Kotlin build systems like Gradle and Maven using JitPack.io
-- webviewko provide a DSL style API and a native API 
-- webviewJar have a better CLI expeience and support JSON serialization using NanoJSON, webviewko decide to leave it to the users to decide which libary thet want to use, we provide a kotlinx-serialization-json example.
-- webviewJar is smaller (0.5 MB) than webviewko (3.5 MB in CLI, 0.5~3.5MB in build systems) and compatible to older Java (1.8). webviewko use newer Java version (11, 17) 
+Initially I just want a webviewJar with a newer webview version. But eventually I rewrote the bindings in pure Kotlin with a little different API. I think it should be an alternative to rather than a modified version of webviewjar.
 
 # About JNA API
 
@@ -32,18 +24,14 @@ implementation("com.github.Winterreisender:webviewko:v0.0.1-experimental.15") {
 }
 
 // Then you can add JNA independently
-implementation("net.java.dev.jna:jna:5.11.0")
+implementation("net.java.dev.jna:jna:5.12.0")
 ```
 
   ~~(for version < v0.0.1-experimental.15)To use JNA Layer API, you must import JNA first.~~
 
 # About x86-32 and ARM Support
 
-It's possible to support x86-32 and ARM and should be easy to do. What we need is just x86-32 and ARM native libaries and maybe a x86-32 and ARM Java environment. If you do have an use case, let us know and we'll start trying to do it. If you have these native libaries, make a pull request and we'll be appreciated.
-
-# About Java 8
-
-It's possible to support Java 8 and should be easy to do. If you do have an use case, let us know and we'll start doing it, or just make a pull request.
+It's possible to support x86-32 and ARM and should be easy to do. What we need is just x86-32 and ARM native libaries and maybe a x86-32 and ARM Java environment. If you do have an use case, let us know and we'll start trying to do it. If you have these native libaries in x86-32 or ARM, make a pull request and we'll be appreciated.
 
 # About Binary Libs
 
@@ -52,20 +40,10 @@ Since `v0.0.1-experimental.10`, we use libs in [webview_nativebuild](https://git
 
 See the [the changelog of releases](https://github.com/Winterreisender/webviewko/releases/) for the version of x64 binary libs we used.
 
-# About Stability
-
-[webviewko](https://github.com/Winterreisender/webviewko) is in very early developing period.
-
 # About Language
 
 All languages, including English, 中文, are accepted.
 
-
-
 # About the Version Number
 
 I always forget to change the `version` in build.gradle.kts, so you may see older version number that are not consistent with the release version, that's quite normal.
-
-# About Kotlin Multiplatform Bindings
-
-That would be a great idea and should not be difficult since there's a good [example](https://kotlinlang.org/docs/native-app-with-c-and-libcurl.html#create-a-definition-file) here. Tell us via [GitHub Discussions](https://github.com/Winterreisender/webviewko/discussions) if you have use cases.
