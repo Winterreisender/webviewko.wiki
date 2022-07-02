@@ -19,6 +19,8 @@ You may see [webview#prerequisites](https://github.com/webview/webview#prerequis
 
 [webviewko](https://github.com/Winterreisender/webviewko) is distributed by JitPack.io for Gradle, Maven, and other build systems. You could follow the [JitPack Guide for webviewko](https://jitpack.io/#Winterreisender/webviewko) to add webviewko to your build system.
 
+GitHub Maven service doesn’t allow for unauthorized access, see [How to allow unauthorised read access to GitHub packages maven repository?](https://github.community/t/how-to-allow-unauthorised-read-access-to-github-packages-maven-repository/115517)
+
 # Use .jar manually
 
 You can also use webviewko manually by using jar file:
