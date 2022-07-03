@@ -109,3 +109,7 @@ We need a `Frameless Window` before the next step of development, see [webview #
 There's not an API, see [webview #450](https://github.com/webview/webview/issues/450) [webview #97](https://github.com/webview/webview/issues/97).
 
 You can try to create a undecorated native window and pass the handle to `webview_create`
+
+# Kotlin/Native
+
+We bind the webview dynamically, so you need to copy the `libwebview.dll` or  `libwebview.so` to the same folder as you program.
