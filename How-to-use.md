@@ -113,3 +113,14 @@ You can try to create a undecorated native window and pass the handle to `webvie
 # Kotlin/Native
 
 We bind the webview dynamically, so you need to copy the `libwebview.dll` or  `libwebview.so` to the same folder as you program.
+
+You also need add rpath for linux
+
+```kotlin
+binaries {
+	executable {
+		entryPoint = "main"
+		linkerOpts("-Wl,-rpath=.") // or $ORIGIN
+	}
+}
+```
