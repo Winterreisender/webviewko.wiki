@@ -38,6 +38,99 @@ You can also use webviewko manually by using jar file:
     ```
 4. Import module and use it. See [API Reference](API-Reference)
 
+# Use GitHub Packages for Kotlin/Native
+
+## 1. Add GitHub Packages for Gradle
+
+Please notice that GitHub Maven service doesn’t allow for unauthorized access (see [How to allow unauthorised read access to GitHub packages maven repository?](https://github.community/t/how-to-allow-unauthorised-read-access-to-github-packages-maven-repository/115517) )
+
+You can read GitHub docs to [Learn more about Maven](https://docs.github.com/articles/configuring-apache-maven-for-use-with-github-package-registry/) or [Gradle](https://docs.github.com/articles/configuring-gradle-for-use-with-github-package-registry/)
+
+
+```kotlin
+repositories {
+    maven {
+        url = uri("https://maven.pkg.github.com/Winterreisender/webviewko")
+        credentials {
+            username = "YOUR-USERNAME"
+            password = "YOUR-GITHUB-TOKEN"
+        }
+    }
+}
+```
+
+## 2. Import webviewko
+
+```kotlin
+kotlin {
+    ...
+    sourceSets {
+        val nativeMain by getting {
+            dependencies {
+                implementation("com.github.winterreisender:webviewko-linux:0.2.0-SNAPSHOT")
+            }
+        }
+        val nativeTest by getting
+    }
+}
+```
+
+## 3. Download dll/so/dylib for your OS
+
+Like C/C++ and other native dynamic link, you need to make sure your program (.exe) can find the dynamic libs (.dll, .so, .dylib).
+
+You can find these files [in the webviewko's project](https://github.com/Winterreisender/webviewko/tree/main/src/nativeMain/nativeInterop/cinterop/webview)  or in [webview_nativebuild](https://github.com/Winterreisender/webview_nativebuild)
+
+
+## 4. Linker the dynamic lib (For Linux and macOS)
+
+Add `linkerOpts` to link the `.so` or `.dylib`. Suppose you save these files at `native/src/nativeMain/resources/linuxx64/`, `native/src/nativeMain/resources/mingwx64/` and `native/src/nativeMain/resources/macosx64/`:
+
+You also need change the rpath for you program to find the `.so` file by adding `-Wl,-rpath=$ORIGIN`
+
+```kotlin
+kotlin{
+    ...
+    nativeTarget.apply {
+        binaries {
+            executable {
+                entryPoint = "main"
+                if(hostOs == "Linux") 
+                    linkerOpts("native/src/nativeMain/resources/linuxx64/libwebview.so","-Wl,-rpath=${'$'}ORIGIN")
+                if(hostOs == "Mac OS X") 
+                    linkerOpts("native/src/nativeMain/resources/macosx64/libwebview.dylib","-Wl,-rpath=${'$'}ORIGIN")
+            }
+        }
+    }
+}
+```
+
+
+## 5. Copy `.so/.dll/.dylib` to output folder.
+
+You can either do it manually or use Gradle:
+
+```kotlin
+kotlin{
+    nativeTarget.apply {
+        binaries {
+            executable {
+                
+                copy {
+                    from(rootDir.resolve("native/src/nativeMain/resources/linux"))
+                    into(outputDirectory)
+                    include("*.dll", "*.dylib", "*.so")
+                    duplicatesStrategy= DuplicatesStrategy.WARN
+                }
+            }
+        }
+    }
+}
+```
+
+A full example can be found at [Winterreisender/webviewkoCLI](https://github.com/Winterreisender/webviewkoCLI)
+
+
 # Sharing between threads
 
 In accordance with ["Is it safe to share a webview between threads?"](https://github.com/webview/webview/issues/77) :
