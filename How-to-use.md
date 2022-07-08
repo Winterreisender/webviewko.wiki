@@ -15,12 +15,6 @@ Production: `apt install libgtk-3-0 libwebkit2gtk-4.0-37`
 
 You may see [webview#prerequisites](https://github.com/webview/webview#prerequisites) for more information.
 
-# Use Gradle/Maven
-
-[webviewko](https://github.com/Winterreisender/webviewko) is distributed by JitPack.io for Gradle, Maven, and other build systems. You could follow the [JitPack Guide for webviewko](https://jitpack.io/#Winterreisender/webviewko) to add webviewko to your build system.
-
-GitHub Maven service doesn’t allow for unauthorized access, see [How to allow unauthorised read access to GitHub packages maven repository?](https://github.community/t/how-to-allow-unauthorised-read-access-to-github-packages-maven-repository/115517)
-
 # Use .jar manually
 
 You can also use webviewko manually by using jar file:
@@ -37,6 +31,37 @@ You can also use webviewko manually by using jar file:
     }
     ```
 4. Import module and use it. See [API Reference](API-Reference)
+
+# Use GitHub Packages for Kotlin/JVM and Java
+
+## 1. Add GitHub Packages for Gradle
+
+Please notice that GitHub Maven service doesn’t allow for unauthorized access (see [How to allow unauthorised read access to GitHub packages maven repository?](https://github.community/t/how-to-allow-unauthorised-read-access-to-github-packages-maven-repository/115517) )
+
+You can read GitHub docs to [Learn more about Maven](https://docs.github.com/articles/configuring-apache-maven-for-use-with-github-package-registry/) or [Gradle](https://docs.github.com/articles/configuring-gradle-for-use-with-github-package-registry/)
+
+
+```kotlin
+repositories {
+    maven {
+        url = uri("https://maven.pkg.github.com/Winterreisender/webviewko")
+        credentials {
+            username = "YOUR-USERNAME"
+            password = "YOUR-GITHUB-TOKEN"
+        }
+    }
+}
+```
+
+## 2. Import webviewko
+
+```kotlin
+dependencies {
+    implementation("com.github.winterreisender:webviewko:0.2.0")
+    implementation("com.github.winterreisender:webviewko-jvm:0.2.0")
+
+}
+```
 
 # Use GitHub Packages for Kotlin/Native
 
@@ -130,8 +155,7 @@ kotlin{
 
 A full example can be found at [Winterreisender/webviewkoCLI](https://github.com/Winterreisender/webviewkoCLI)
 
-
-# Sharing between threads
+# About Sharing between threads
 
 In accordance with ["Is it safe to share a webview between threads?"](https://github.com/webview/webview/issues/77) :
 
@@ -202,18 +226,3 @@ We need a `Frameless Window` before the next step of development, see [webview #
 There's not an API, see [webview #450](https://github.com/webview/webview/issues/450) [webview #97](https://github.com/webview/webview/issues/97).
 
 You can try to create a undecorated native window and pass the handle to `webview_create`
-
-# Kotlin/Native
-
-We bind the webview dynamically, so you need to copy the `libwebview.dll` or  `libwebview.so` to the same folder as you program.
-
-You also need add rpath for linux
-
-```kotlin
-binaries {
-	executable {
-		entryPoint = "main"
-		linkerOpts("-Wl,-rpath=.") // or $ORIGIN
-	}
-}
-```
