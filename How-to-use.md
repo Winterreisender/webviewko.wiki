@@ -6,12 +6,7 @@ Developers and end-users must have the [WebView2 runtime](https://developer.micr
 
 ## Linux
 
-The [GTK](https://docs.gtk.org/gtk3/) and [WebKit2GTK](https://webkitgtk.org/) libraries are required for development and distribution. You need to check your package repositories regarding how to install those those.
-
-### Debian-based systems:
-
-Development: `apt install libgtk-3-dev libwebkit2gtk-4.0-dev`  
-Production: `apt install libgtk-3-0 libwebkit2gtk-4.0-37`  
+The [GTK](https://docs.gtk.org/gtk3/) and [WebKit2GTK](https://webkitgtk.org/) libraries are required for development and distribution.
 
 You may see [webview#prerequisites](https://github.com/webview/webview#prerequisites) for more information.
 
