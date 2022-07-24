@@ -10,23 +10,6 @@ The [GTK](https://docs.gtk.org/gtk3/) and [WebKit2GTK](https://webkitgtk.org/) l
 
 You may see [webview#prerequisites](https://github.com/webview/webview#prerequisites) for more information.
 
-# Use .jar manually
-
-You can also use webviewko manually by using jar file:
-
-1. Download `.jar` from [GitHub Releases](https://github.com/Winterreisender/webviewko/releases)
-2. Copy `webviewko-0.0.1.jar` to your project, suppose it in `src/main/libs/webviewjar-0.0.1.jar`
-3. If you are using a build system like Gradle, Maven, you need to manually add webviewko as local dependency for your project. In Gradle, you need:
-    ```kotlin
-    dependencies {
-        implementation(fileTree(mapOf(
-            "dir" to "src/main/libs",
-            "include" to listOf("*.jar")
-        )))
-    }
-    ```
-4. Import module and use it. See [API Reference](API-Reference)
-
 # Use GitHub Packages for Kotlin/JVM and Java
 
 ## 1. Add GitHub Packages for Gradle
@@ -149,6 +132,23 @@ kotlin{
 ```
 
 A full example can be found at [Winterreisender/webviewkoCLI](https://github.com/Winterreisender/webviewkoCLI)
+
+# Use .jar manually
+
+You can also use webviewko manually by using jar file:
+
+1. Download `.jar` from [GitHub Releases](https://github.com/Winterreisender/webviewko/releases)
+2. Copy `webviewko-0.0.1.jar` to your project, suppose it in `src/main/libs/webviewjar-0.0.1.jar`
+3. If you are using a build system like Gradle, Maven, you need to manually add webviewko as local dependency for your project. In Gradle, you need:
+    ```kotlin
+    dependencies {
+        implementation(fileTree(mapOf(
+            "dir" to "src/main/libs",
+            "include" to listOf("*.jar")
+        )))
+    }
+    ```
+4. Import module and use it.
 
 # About Sharing between threads
 
