@@ -12,6 +12,8 @@ cd webviewko
 gradle publishToMavenLocal
 ```
 
+Then you could find maven packages in `~\.m2\repository\com\github\winterreisender\`
+
 ## Build FatJar
 
 ```shell
