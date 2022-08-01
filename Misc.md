@@ -8,7 +8,7 @@ We're waiting for webview's Android support in [webview#426](https://github.com/
 
 # About webviewko and webviewJar
 
-Initially I just want a webviewJar with a newer webview version. But eventually I rewrote the bindings in pure Kotlin with a little different API. I think it should be an alternative to rather than a modified version of webviewjar.
+Initially I just want a webviewJar with a newer webview version. But eventually I rewrote the whole project in pure Kotlin with a different API. I think it should be an alternative to rather than a modified version of webviewjar. Then I change the name to "webviewko". Thanks to webviewjar's contributors, this project is inspired by and initially forked from your early works.
 
 # About JNA API
 
