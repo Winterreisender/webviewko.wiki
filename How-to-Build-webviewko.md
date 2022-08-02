@@ -1,21 +1,18 @@
 # How to Build webviewko
 
-## Clone
+1. Clone
 ```shell
 git clone https://github.com/Winterreisender/webviewko
 cd webviewko
 ```
 
-## Build Multiplatform Maven packages
-
+2. Build Multiplatform Maven packages
 ```shell
 gradle publishToMavenLocal
 ```
-
 Then you could find maven packages in `~\.m2\repository\com\github\winterreisender\`
 
-## Build FatJar
-
+3. Build FatJar
 ```shell
 gradle shadowJar
 ```
