@@ -1,3 +1,17 @@
+# Throw exceptions to JS
+
+`JSRejectException` thrown in `bind` will be caught and thrown to JS (reject the Promise). This is a binding to `webview_return` with `status = 1`
+
+```kotlin
+bind("ktExceptionTest") {
+    throw NotImplementedError() // Should crash
+}
+
+bind("jsRejectTest") {
+    throw WebviewKo.JSRejectException("NotImplemented") // Should call `Promise.reject(reason :string)` and Get an Exception in JS
+}
+```
+
 # About Sharing between threads
 
 In accordance with ["Is it safe to share a webview between threads?"](https://github.com/webview/webview/issues/77) :
