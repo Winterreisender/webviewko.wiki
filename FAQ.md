@@ -6,13 +6,13 @@ In accordance with ["Is it safe to share a webview between threads?"](https://gi
 
 You're supposed to use [dispatch](https://winterreisender.github.io/webviewko/kdoc/webviewko/com.github.winterreisender.webviewko/-webview-ko/dispatch.html) when you call webview from another thread.
 
-See [TestKt.kt](https://github.com/Winterreisender/webviewko/blob/main/src/test/kotlin/TestKt.kt)'s `apiLayer thread simple` test for an example.
+See [Test.kt](https://github.com/Winterreisender/webviewko/blob/main/src/commonTest/kotlin/Test.kt).
 
 # About JSON Serialization
 
 We have not decided which JSON serialization is going to be used, or maybe we should leave it to the user.   
 When you use `WebviewKo.bind(name, callback)`, the `callback` parameter is `(String)->String`, and both of the input and output should be Json.  
-An example using kotlinx-serialization-json can be found in [TestKt](https://github.com/Winterreisender/webviewko/blob/main/src/test/kotlin/TestKt.kt)
+An example using kotlinx-serialization-json can be found in [Test.kt](https://github.com/Winterreisender/webviewko/blob/main/src/commonTest/kotlin/Test.kt)
 
 # About Window Icon
 
@@ -23,8 +23,6 @@ It's not able to modify the window icon directly now. This is due to [webview #2
 Why it's difficult:
 
 Porting webviewko to an AWT/Swing Component is definitely a great idea. But it's quite difficult to embed a native window to AWT/Swing Component. The most method I searched is either nonsense or outdated. If you know how to do it, please make a pull request or tell us about the way.
-
-For now, you can follow 
 
 These resources may be helpful:
 
