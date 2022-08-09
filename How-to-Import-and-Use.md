@@ -9,8 +9,8 @@ See [webview#prerequisites](https://github.com/webview/webview#prerequisites) fo
 
 # Using Gradle with Kotlin/JVM and Java
 
-1. Add GitLab Packages for Gradle
-webviewko is published in GitLab Package Registry, you need to add webviewko's maven repo by using:
+1. Add GitLab Packages for Gradle  
+webviewko is published in GitLab Package Registry, so you need to add webviewko's maven repo by using:
 ```kotlin
 repositories {
     maven("https://gitlab.com/api/v4/projects/38224197/packages/maven")
@@ -27,8 +27,8 @@ dependencies {
 
 # Using Gradle with Kotlin/Native
 
-1. Add GitLab Packages for Gradle
-webviewko is published in GitlLab Package Registry, you need to add webviewko's maven repo by using:
+1. Add GitLab Packages for Gradle  
+webviewko is published in GitlLab Package Registry, so you need to add webviewko's maven repo by using:
 ```kotlin
 repositories {
     maven("https://gitlab.com/api/v4/projects/38224197/packages/maven")
