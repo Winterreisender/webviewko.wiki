@@ -47,3 +47,7 @@ All languages, including English, 中文, are accepted.
 # About the Version Number
 
 I always forget to change the `version` in build.gradle.kts, so you may see older version number that are not consistent with the release version, that's quite normal.
+
+# About EBWebView Folder
+
+see [MicrosoftEdge/WebView2Feedback#2023](https://github.com/MicrosoftEdge/WebView2Feedback/issues/2023) and https://docs.microsoft.com/en-us/microsoft-edge/webview2/concepts/user-data-folder?tabs=win32
