@@ -50,4 +50,6 @@ I always forget to change the `version` in build.gradle.kts, so you may see olde
 
 # About EBWebView Folder
 
-see [MicrosoftEdge/WebView2Feedback#2023](https://github.com/MicrosoftEdge/WebView2Feedback/issues/2023) and https://docs.microsoft.com/en-us/microsoft-edge/webview2/concepts/user-data-folder?tabs=win32
+MS Webview2 will create an EBWebView for every application to save `UserData` like `~\AppData\Roaming\test.exe\EBWebView`
+
+See [MicrosoftEdge/WebView2Feedback#2023](https://github.com/MicrosoftEdge/WebView2Feedback/issues/2023) and https://docs.microsoft.com/en-us/microsoft-edge/webview2/concepts/user-data-folder?tabs=win32
