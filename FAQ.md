@@ -47,47 +47,7 @@ It's not able to modify the window icon directly now. This is due to [webview #2
 
 # About AWT/Swing Component
 
-Why it's difficult:
-
-Porting webviewko to an AWT/Swing Component is definitely a great idea. But it's quite difficult to embed a native window to AWT/Swing Component. The most method I searched is either nonsense or outdated. If you know how to do it, please make a pull request or tell us about the way.
-
-These resources may be helpful:
-
-- [Embed HWND (Window Handle) in a JPanel](https://stackoverflow.com/questions/4809713/embed-hwnd-window-handle-in-a-jpanel)
-- [the webviewjar's document about AWT/Swing Component](https://github.com/shannah/webviewjar#using-java-api-from-swing-javafx-or-other-ui-toolkit)
-
-**Update**: We're trying to embed it using JNA Platform:
-
-```kotlin
-val c = Canvas().apply {
-    size = Dimension(200,200)
-}
-
-val f = Frame("Hello").apply {
-    layout = FlowLayout()
-    size = Dimension(800,200)
-    add(c)
-    Button("Hello").also(::add)
-}
-
-var pWin :Pointer? = Pointer.NULL
-
-with(WebviewJNA.getLib()) {
-    val pWebview = webview_create(1, null)
-    pWin = webview_get_window(pWebview)
-
-    f.isVisible = true
-    val r = User32.INSTANCE.SetParent(HWND(pWin),HWND(getComponentPointer(c)))
-
-    webview_set_title(pWebview, "Hello")
-    webview_set_size(pWebview, 800, 600, WebviewJNA.WEBVIEW_HINT_MAX)
-    webview_navigate(pWebview, "https://example.com")
-    webview_run(pWebview)
-    webview_destroy(pWebview)
-}
-```
-
-We need a `Frameless Window` before the next step of development, see [webview #450](https://github.com/webview/webview/issues/450) [webview #97](https://github.com/webview/webview/issues/97)
+Thanks to Casterlabs/Webview, a new Java binding, we're able to support AWT now. If you're interested in Java support, Casterlabs/Webview will be a good choice.
 
 # About borderless/frameless/undecorated window
 
