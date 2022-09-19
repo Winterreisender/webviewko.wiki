@@ -49,6 +49,10 @@ It's not able to modify the window icon directly now. This is due to [webview #2
 
 Thanks to Casterlabs/Webview, a new Java binding, we're able to support AWT now. If you're interested in Java support, Casterlabs/Webview will be a good choice.
 
+# About Compose Desktop Support
+
+Experiment: https://github.com/Winterreisender/webviewko-compose
+
 # About borderless/frameless/undecorated window
 
 There's not an API, see [webview #450](https://github.com/webview/webview/issues/450) [webview #97](https://github.com/webview/webview/issues/97).
