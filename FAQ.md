@@ -51,7 +51,7 @@ Thanks to Casterlabs/Webview, a new Java binding, we're able to support AWT now.
 
 # About Compose Desktop Support
 
-Experiment: https://github.com/Winterreisender/webviewko/compose
+Experiment: https://github.com/Winterreisender/webviewko/tree/main/compose
 
 # About borderless/frameless/undecorated window
 
