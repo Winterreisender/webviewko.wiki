@@ -27,6 +27,8 @@ dependencies {
 
 # Using Gradle with Kotlin/Native
 
+These steps is no longer required in 0.6, except Linux.
+
 1. Add GitLab Packages for Gradle  
 webviewko is published in GitlLab Package Registry, so you need to add webviewko's maven repo by using:
 ```kotlin
