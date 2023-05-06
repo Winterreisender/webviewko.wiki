@@ -2,3 +2,5 @@
 
 _(Font in the banner is [LxgwWenKai](https://github.com/lxgw/LxgwWenKai), licensed under [OFL-1.1](https://github.com/lxgw/LxgwWenKai/blob/main/License.txt))_
 
+Some WIKI may be outdated! Please tell us if you like!
+
