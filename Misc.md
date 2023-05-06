@@ -2,9 +2,10 @@
 
 We're waiting for webview's Android support in [webview#426](https://github.com/webview/webview/pull/426) and [webview#103](https://github.com/webview/webview/issues/103). It not a good idea for a "binding" libary to support Android using `Webview` component in Android.
 
-# About webviewko and webviewJar
+# About webviewko and webviewjar
 
-Initially I just want a webviewJar with a newer webview version. But eventually I rewrote the whole project in pure Kotlin with a different API. I think it should be an alternative to rather than a modified version of webviewjar. Then I change the name to "webviewko". Thanks to webviewjar's contributors, this project is inspired by and initially forked from your early works.
+Initially I just want a webviewjar with a newer webview version. But eventually I rewrote the whole project in pure Kotlin with a different API. I think it should be an alternative to rather than a modified version of webviewjar. Then I change the name to "webviewko". Thanks to webviewjar's contributors, this project is inspired by and initially forked from your early works.
+You may see the contributors of webviewjar in the contributors of this project, that's because the reason mentioned above.
 
 # About webviewko and webview_java
 
