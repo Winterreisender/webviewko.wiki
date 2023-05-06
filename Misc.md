@@ -1,7 +1,3 @@
-# About CLI
-
-If you're looking for a commandline interface like what webviewjar have, you may see [Winterreisender/webviewkoCLI](https://github.com/Winterreisender/webviewkoCLI)
-
 # About Kotlin/Android
 
 We're waiting for webview's Android support in [webview#426](https://github.com/webview/webview/pull/426) and [webview#103](https://github.com/webview/webview/issues/103). It not a good idea for a "binding" libary to support Android using `Webview` component in Android.
@@ -9,6 +5,10 @@ We're waiting for webview's Android support in [webview#426](https://github.com/
 # About webviewko and webviewJar
 
 Initially I just want a webviewJar with a newer webview version. But eventually I rewrote the whole project in pure Kotlin with a different API. I think it should be an alternative to rather than a modified version of webviewjar. Then I change the name to "webviewko". Thanks to webviewjar's contributors, this project is inspired by and initially forked from your early works.
+
+# About webviewko and webview_java
+
+webviewko starts earlier than webview_java, while webview_java is offically maintained. If you're using Java, you're recommended to use webview_java, if you're using Kotlin/JVM, both webviewko and webview_java are OK.
 
 # About JNA API
 
