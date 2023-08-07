@@ -37,7 +37,7 @@ It's possible to support x86-32 and ARM and should be easy to do. What we need i
 # About Binary Libs
 
 We used to use x64 binary libs (dll, so, dylib) from [webview_csharp](https://github.com/webview/webview_csharp/tree/master/libs) [f9e0550](https://github.com/webview/webview_csharp/commit/f9e0550c4bfc9f1620baf517094aa5308824def8).
-Since `v0.0.1-experimental.10`, we use libs in [webview_nativebuild](https://github.com/Winterreisender/webview_nativebuild)
+Since `v0.0.1-experimental.10`, we use libs in [webview-xmake](https://github.com/Winterreisender/webview-xmake)
 
 See the [the changelog of releases](https://github.com/Winterreisender/webviewko/releases/) for the version of x64 binary libs we used.
 
