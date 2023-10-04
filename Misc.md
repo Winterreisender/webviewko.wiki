@@ -1,9 +1,9 @@
 # Me and webviewko
 
-Today is 2023-10-04, in which I decided to give up maintancing webviewko. webviewko is the first project I made for the open source community, it really helped me a lot by builing up my confidence and letting me know that anyone could join the open source community -- you don't need to be an expert, don't need to write cool and complicated code, to start a open source code. All you need are passion and basic code skills.
-A year passed since I made my first pull request to webview, adding a link to webviewko. It's really memorable. But every story, no matter good or bad, has an end. This project's ending is not bad, it's a really nice project for starters like me. 
-The main reason is that I'm not interested in Kotlin anymore. Kotlin is an expressive programming language and it tried to reuse the ecosystem of Java, But it is not popular enough like JS and not impressive enough like Rust. It doesn't mean Kotlin is a bad language, it's certainly better that Java and maybe even better than JS.
-Goodbye webviewko. May be some years later, I'll remind the afternoon when I ran the `git push`.
+Today is 2023-10-04, in which I decided to give up maintancing webviewko. webviewko is the first project I made for the open source community, it really helped me a lot by builing up my confidence and letting me know that anyone could join the open source community -- you don't need to be an expert, don't need to write cool and complicated code, to start a open source code. All you need are passion and basic code skills.  
+A year passed since I made my first pull request to webview, adding a link to webviewko. It's really memorable. But every story, no matter good or bad, has an end. This project's ending is not bad, it's a really nice project for starters like me.   
+The main reason is that I'm not interested in Kotlin anymore. Kotlin is an expressive programming language and it tried to reuse the ecosystem of Java, But it is not popular enough like JS and not impressive enough like Rust. It doesn't mean Kotlin is a bad language, it's certainly better that Java and maybe even better than JS.  
+Farewell, webviewko. May be some years later, I'll remind the afternoon when I ran the `git push`.  
 
 # About Kotlin/Android
 
